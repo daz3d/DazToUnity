@@ -84,7 +84,7 @@ namespace Daz3D
                     }
                     // retrieve FBX file path
                     var text = System.IO.File.ReadAllText(localPath + "/" + dtuFilename);
-                    var root = SimpleJSON.JSON.Parse(text);
+                    var root = DazSimpleJSON.JSON.Parse(text);
                     var fbxSourcePath = root["FBX File"].Value;
                     var fbxFilename = System.IO.Path.GetFileName(fbxSourcePath);
                     if (System.IO.File.Exists(localPath + "/" + fbxFilename) == false)

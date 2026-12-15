@@ -2969,7 +2969,7 @@ namespace Daz3D
 			//var dtu = JsonUtility.FromJson<DTU>(text);
 
 
-			var root = SimpleJSON.JSON.Parse(text);
+			var root = DazSimpleJSON.JSON.Parse(text);
 
 			dtu.AssetID = root["Asset Id"].Value;
 			dtu.AssetName = root["Asset Name"].Value;
