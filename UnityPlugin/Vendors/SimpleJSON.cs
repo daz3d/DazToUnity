@@ -40,7 +40,8 @@ using System.Globalization;
 using System.Linq;
 using System.Text;
 
-namespace SimpleJSON
+// Own namespace to avoid CS0433 collisions with other packages shipping SimpleJSON (e.g. TextMateSharp in com.unity.collab-proxy).
+namespace DazSimpleJSON
 {
     public enum JSONNodeType
     {
